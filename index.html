@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WANTED: SUPERHUMAN</title>
+
+  <!--
+    AI ASSISTANCE:
+    Tool: Claude (Anthropic)
+    Citation: (Anthropic, 2026)
+    Date: December, 2026
+    edited by me : style, colors, images, textes...
+    
+  -->
+
+  <!-- Bootstrap 5.3.3 · MIT License
+       Source: Bootstrap Team. (2024).
+       Bootstrap (v5.3.3) [Software].
+       https://getbootstrap.com
+  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ქართული შრიფტი -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: #F8F5F2;
+      color: #303849;
+      font-family: "Noto Sans Georgian", sans-serif;
+      line-height: 1.8;
+    }
+
+    .navbar, .dark-section, footer { background: #F0EAF0; }
+    .navbar-brand, .orange, h2 span { color: #D98FA8 !important; }
+    .navbar-brand { font-weight: 900; }
+    .nav-link { color: #465064 !important; }
+    .nav-link:hover { color: #D98FA8 !important; }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 10vw, 8rem);
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .hero h1 span { display: block; color: #D98FA8; }
+    .hero p, .description { color: #687386; }
+    section { padding: 85px 0; border-top: 1px solid #E4DCE2; }
+    h2 { font-weight: 900; font-size: clamp(2rem, 5vw, 3.8rem); }
+    .number { color: #91BBD3; font-size: .8rem; font-weight: 700; }
+
+    .stat-card, .method-card, .finding {
+      background: #FFFFFF;
+      border: 1px solid #E8DDE3;
+      border-radius: 4px;
+      padding: 25px;
+      height: 100%;
+    }
+
+    .stat-card h3 { color: #D98FA8; font-size: 2.8rem; font-weight: 900; }
+    .chart { background: #FFFFFF; padding: 8px; margin-top: 30px; }
+    .chart iframe { width: 100%; height: 520px; border: 0; }
+    .finding { border-left: 3px solid #91BBD3; margin-top: 25px; }
+    .finding h5, .method-card h5 { color: #D98FA8; font-weight: 700; }
+    .method-card p, .finding p { color: #687386; font-size: .9rem; }
+
+    .warning {
+      background: #EAF3F8;
+      border: 1px solid #91BBD3;
+      padding: 20px;
+      color: #303849;
+      margin-top: 25px;
+    }
+
+    .btn-orange {
+      background: #D98FA8;
+      color: #FFFFFF;
+      font-weight: 700;
+      border: 0;
+    }
+
+    .btn-orange:hover { background: #C77C98; color: #FFFFFF; }
+    footer { padding: 25px 0; color: #687386; font-size: .8rem; }
+
+    @media (max-width: 576px) {
+      .chart iframe { height: 430px; }
+      section { padding: 60px 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ნავიგაციის მენიუ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">WANTED: SUPERHUMAN</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainMenu" aria-controls="mainMenu"
+              aria-expanded="false" aria-label="მენიუს გახსნა">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">კვლევის შესახებ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#research">მიგნებები</a></li>
+          <li class="nav-item"><a class="nav-link" href="#method">მეთოდოლოგია</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- მთავარი ეკრანი -->
+  <header class="hero" id="top">
+    <div class="container">
+      <p class="number">მონაცემთა ჟურნალისტური კვლევა · საქართველოს შრომის ბაზარი</p>
+      <h1>WANTED:<span>SUPERHUMAN.</span></h1>
+      <p class="lead mt-4">
+        ერთი ვაკანსია. ათი განსხვავებული უნარი. სამუშაო გამოცდილება.
+        უმაღლესი განათლება. და კიდევ კომუნიკაბელურობა, პასუხისმგებლობა,
+        გუნდურობა და სტრესის მართვა. ვის ეძებენ დამსაქმებლები თანამშრომელს
+        თუ სუპერადამიანს?
+      </p>
+      <p class="small text-secondary mt-4">წყარო: Jobs.ge · საწყისი ნიმუში: 10 ვაკანსია · 2026 წელი</p>
+      <a href="#about" class="btn btn-orange mt-3">კვლევის ნახვა ↓</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- კვლევის შესავალი -->
+    <section class="dark-section" id="about">
+      <div class="container">
+        <p class="number">კვლევის მთავარი კითხვა</p>
+        <h2>დამსაქმებლები თანამშრომელს ეძებენ თუ <span>სუპერადამიანს?</span></h2>
+        <p class="description mt-3">
+          თანამედროვე ვაკანსიებში პროფესიულ ცოდნასთან ერთად ხშირად გვხვდება
+          მოთხოვნები კომუნიკაციაზე, პასუხისმგებლობაზე, გუნდურ მუშაობასა და
+          სხვა პიროვნულ თვისებებზე. ამ კვლევაში ვაკვირდებით, რამდენად ფართოა
+          ერთი პოზიციისთვის საჭირო უნარების ჩამონათვალი და რა კომბინაციებს ითხოვენ დამსაქმებლები.
+        </p>
+
+        <h3 class="orange fw-bold mt-5">ერთი სამუშაო ადგილი რამდენი განსხვავებული უნარი უნდა ჰქონდეს ერთ ადამიანს?</h3>
+
+        <!-- სამი სტატისტიკური ბარათი -->
+        <div class="row g-3 mt-4">
+          <div class="col-md-4">
+            <div class="stat-card">
+              <h3>10</h3>
+              <p class="text-secondary mb-0">გაანალიზებული ვაკანსია</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card">
+              <h3>10.5</h3>
+              <p class="text-secondary mb-0">საშუალო რაოდენობის უნარი ერთ ვაკანსიაზე</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card">
+              <h3>60%</h3>
+              <p class="text-secondary mb-0">ვაკანსიებისა, სადაც 8 ან მეტი უნარია მოთხოვნილი (6/10)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- კვლევის ოთხი მიმართულება -->
+    <section id="research">
+      <div class="container">
+        <p class="number">ოთხი მიმართულება · ოთხი კითხვა</p>
+        <h2>რას ითხოვენ <span>დამსაქმებლები?</span></h2>
+        <p class="description">
+          ვაკანსიების ტექსტების მიხედვით შევისწავლეთ უნარების რაოდენობა,
+          მათი თანხვედრა, გამოცდილებისა და განათლების მოთხოვნები და
+          პროფესიულ კომპეტენციებთან ერთად მოთხოვნილი პიროვნული თვისებები.
+        </p>
+      </div>
+    </section>
+
+    <!-- თავი 1 -->
+    <section class="dark-section" id="chapter1">
+      <div class="container">
+        <p class="number">01 / უნარების რაოდენობა</p>
+        <h2>რამდენი პროფესია უნდა <span>შეითავსოს</span> ერთმა ადამიანმა?</h2>
+        <p class="description">
+          რამდენი განსხვავებული უნარია საჭირო ერთი ვაკანსიისთვის?
+          მიმდინარე ნიმუშში ერთ ვაკანსიაზე საშუალოდ 10.5 უნარი მოდის,
+          ხოლო ექვს ვაკანსიაში რვა ან მეტი უნარია ჩამოთვლილი.
+        </p>
+
+        <div class="chart">
+          <iframe src="https://flo.uri.sh/visualisation/31197298/embed"
+            title="უნარების რაოდენობა ერთ ვაკანსიაში" loading="lazy"></iframe>
+        </div>
+
+        <div class="finding">
+          <h5>რას გვიჩვენებს არსებული ნიმუში?</h5>
+          <p>
+            გაანალიზებული 10 ვაკანსიიდან 6-ში დამსაქმებელი მინიმუმ
+            8 განსხვავებულ უნარს ითხოვს. ეს საწყისი ნიმუშის შედეგია
+            და არა Jobs.ge-ზე არსებული ყველა ვაკანსიის სურათი.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- თავი 2 -->
+    <section id="chapter2">
+      <div class="container">
+        <p class="number">02 / უნარების კომბინაციები</p>
+        <h2>უნარების ყველაზე უცნაური <span>კომბინაციები</span></h2>
+        <p class="description">
+          რომელი უნარები გვხვდება ერთ ვაკანსიაში ერთად?
+          არსებული მონაცემებით, ინგლისური და მულტიტასკინგი ყველაზე ხშირად თანხვდება.
+        </p>
+
+        <div class="chart">
+          <iframe src="https://flo.uri.sh/visualisation/31198011/embed"
+            title="უნარების თანხვედრა" loading="lazy"></iframe>
+        </div>
+
+        <div class="finding">
+          <h5>ყველაზე ხშირი წყვილი</h5>
+          <p>
+            <strong>ინგლისური + მულტიტასკინგი</strong> — 4 თანხვედრა.
+            ეს ნიშნავს, რომ ორივე უნარი ერთსა და იმავე ვაკანსიაშია მოთხოვნილი.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- თავი 3 -->
+    <section class="dark-section" id="chapter3">
+      <div class="container">
+        <p class="number">03 / გამოცდილება და განათლება</p>
+        <h2>გამოცდილება არ გაქვს? მაშინ <span>სუპერადამიანი</span> უნდა იყო?</h2>
+        <p class="description">
+          შევამოწმეთ, რამდენად ხშირად ითხოვენ ვაკანსიები სამუშაო
+          გამოცდილებასა და უმაღლეს განათლებას ერთდროულად.
+        </p>
+
+        <div class="chart">
+          <iframe src="https://flo.uri.sh/visualisation/31197025/embed"
+            title="გამოცდილებისა და განათლების მოთხოვნები" loading="lazy"></iframe>
+        </div>
+
+        <div class="finding">
+          <h5>მოთხოვნების განაწილება</h5>
+          <p>
+            3 ვაკანსიაში მოთხოვნილია გამოცდილებაც და უმაღლესი განათლებაც;
+            4-ში მხოლოდ გამოცდილება; 1-ში მხოლოდ უმაღლესი განათლება;
+            2-ში კი არცერთი არ არის პირდაპირ მოთხოვნილი.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- თავი 4 -->
+    <section id="chapter4">
+      <div class="container">
+        <p class="number">04 / პროფესიული და პიროვნული თვისებები</p>
+        <h2>პროფესიონალი უნდა იყო თუ უბრალოდ <span>კარგი ადამიანი?</span></h2>
+        <p class="description">
+          პროფესიულ უნარებთან ერთად ვაკანსიებში პიროვნული თვისებებიც გვხვდება.
+          მათ შორის ყველაზე ხშირად ყურადღება დეტალებისადმი და მულტიტასკინგია მოთხოვნილი.
+        </p>
+
+        <div class="chart">
+          <iframe src="https://flo.uri.sh/visualisation/31197182/embed"
+            title="პროფესიული უნარები და პიროვნული თვისებები" loading="lazy"></iframe>
+        </div>
+
+        <div class="finding">
+          <h5>რა გამოიკვეთა?</h5>
+          <p>
+            ყურადღება დეტალებისადმი და მულტიტასკინგი თითოეულს 4 ვაკანსიაში ვხვდებით;
+            კომუნიკაცია — 3-ში; ორგანიზებულობა, პრობლემის გადაჭრა და გუნდური მუშაობა —
+            თითოეულს 2-ში.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- მეთოდოლოგია -->
+    <section class="dark-section" id="method">
+      <div class="container">
+        <p class="number">კვლევის მეთოდოლოგია</p>
+        <h2>როგორ შევაგროვეთ და <span>დავამუშავეთ</span> მონაცემები?</h2>
+        <p class="description">
+          კვლევა ეფუძნება Jobs.ge-ზე გამოქვეყნებული ვაკანსიების ტექსტების ანალიზს.
+          თითოეული განცხადება შეფასდა პროფესიული უნარების, პიროვნული თვისებების,
+          სამუშაო გამოცდილებისა და უმაღლესი განათლების მოთხოვნების მიხედვით.
+        </p>
+
+        <!-- მეთოდოლოგიის ბარათები -->
+        <div class="row g-3 mt-4">
+          <div class="col-md-6">
+            <div class="method-card">
+              <h5>01. წყარო</h5>
+              <p>Jobs.ge — ვაკანსიების აღწერები და დამსაქმებლების მოთხოვნები.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="method-card">
+              <h5>02. ნიმუში</h5>
+              <p>მოწოდებულ Excel-ბაზაში კოდირებულია 10 ვაკანსია, 2026 წლის ნოემბერ-დეკემბრიდან.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="method-card">
+              <h5>03. სფეროები</h5>
+              <p>ფინანსები; გაყიდვები და შესყიდვები; ადმინისტრაცია და მენეჯმენტი; ლოგისტიკა; IT.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="method-card">
+              <h5>04. დათვლის წესი</h5>
+              <p>უნარები დაითვალა ვაკანსიის ტექსტში მითითებული მოთხოვნების მიხედვით. გამოცდილება და განათლება ცალკე აღირიცხა.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-4 small text-secondary">
+          წყარო:
+          <a href="https://www.jobs.ge/" target="_blank" class="orange">Jobs.ge</a> ·
+          დიაგრამები: Flourish
+        </p>
+      </div>
+    </section>
+
+    <!-- დასკვნითი ნაწილი -->
+    <section class="text-center">
+      <div class="container py-5">
+        <p class="number">ბოლო კითხვა</p>
+        <h2>ადამიანი თუ <span>სუპერადამიანი?</span></h2>
+        <p class="description mx-auto mt-3" style="max-width: 650px;">
+          როცა ერთ ვაკანსიაში პროფესიული ცოდნა, დამატებითი უნარები,
+          გამოცდილება, განათლება და პიროვნული თვისებები ერთიანდება,
+          სად გადის ზღვარი რეალისტურ მოთხოვნასა და იდეალურ კანდიდატს შორის?
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <span>WANTED: SUPERHUMAN · მონაცემთა ჟურნალისტიკის პროექტი</span>
+      <span>წყარო: Jobs.ge · დიაგრამები: Flourish</span>
+    </div>
+
+    <!-- AI and software attribution -->
+    <div class="container mt-3">
+      <p class="mb-1">
+        AI assistance: Claude (Anthropic, 2026).
+      </p>
+      <p class="mb-0">
+        Software: Bootstrap Team. (2024).
+        Bootstrap (v5.3.3) [Software].
+        <a href="https://getbootstrap.com" target="_blank" class="orange">
+          https://getbootstrap.com
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 · MIT License
+       Source: Bootstrap Team. (2024).
+       Bootstrap (v5.3.3) [Software].
+       https://getbootstrap.com
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
